@@ -1,0 +1,20 @@
+print("hello world!")
+# print one by one
+print(" one \n two \n three")
+# contention
+print("hello"+" world")
+# user input
+name =input("whats your name")
+print("your name is: "+name)
+# find a length
+print(len(name))
+# same above
+name =input("whats your name: ")
+length =len(name)
+print("your name is :"+name)
+print("length of name is :",length)
+# day one project
+print("Welcome to the Band Name Generator.")
+city_name = input("what's the name of the city you grew up in?\n")
+pet_name =input("what's your pet's name?\n")
+print("your band name could be: " + city_name +" " +  pet_name)
